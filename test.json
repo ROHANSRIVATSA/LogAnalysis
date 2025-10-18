@@ -1,0 +1,22 @@
+[
+  {
+    "level": "INFO",
+    "message": "System started successfully"
+  },
+  {
+    "level": "WARNING",
+    "message": "Disk space at 80% capacity"
+  },
+  {
+    "level": "ERROR",
+    "message": "Failed to connect to database"
+  },
+  {
+    "level": "INFO",
+    "message": "User admin logged in"
+  },
+  {
+    "level": "WARNING",
+    "message": "High memory usage detected"
+  }
+]

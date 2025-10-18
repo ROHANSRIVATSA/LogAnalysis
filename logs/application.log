@@ -1,0 +1,2 @@
+2025-04-24T18:35:10.631-04:00  INFO 36088 --- [log-analyzer] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-04-24T18:35:16.336-04:00  INFO 36088 --- [log-analyzer] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete

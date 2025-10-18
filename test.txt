@@ -1,0 +1,5 @@
+2025-02-28 08:00:00 [INFO] - System started successfully.
+2025-02-28 08:05:00 [ERROR] - Unable to connect to the database.
+2025-02-28 08:10:00 [WARNING] - Disk space running low.
+2025-02-28 08:15:00 [INFO] - User logged in.
+2025-02-28 08:20:00 [ERROR] - Failed to send email.

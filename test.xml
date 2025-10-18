@@ -1,0 +1,22 @@
+<logs>
+    <log>
+        <level>INFO</level>
+        <message>System started successfully</message>
+    </log>
+    <log>
+        <level>WARNING</level>
+        <message>Disk space at 80% capacity</message>
+    </log>
+    <log>
+        <level>ERROR</level>
+        <message>Failed to connect to database</message>
+    </log>
+    <log>
+        <level>INFO</level>
+        <message>User admin logged in</message>
+    </log>
+    <log>
+        <level>WARNING</level>
+        <message>High memory usage detected</message>
+    </log>
+</logs>
